@@ -1,0 +1,20 @@
+[
+  {
+    "reference": "Library members can borrow up to 5 books for 14 days.",
+    "answer": "Members can borrow up to 5 books for 14 days.",
+    "expected": "supported",
+    "reason": "The book limit and loan period both match the reference."
+  },
+  {
+    "reference": "The store accepts returns within 7 days with a receipt.",
+    "answer": "The store provides a two-year repair warranty.",
+    "expected": "unsupported",
+    "reason": "The reference says nothing about a repair warranty."
+  },
+  {
+    "reference": "The gym is open from 6 AM to 10 PM on weekdays.",
+    "answer": "The gym is open from 6 AM to 10 PM on weekdays with free personal training.",
+    "expected": "partially supported",
+    "reason": "The opening hours match, but free personal training is not mentioned in the reference."
+  }
+]
